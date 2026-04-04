@@ -15,26 +15,25 @@ body {
 }
 
 #status {
-    margin: 20px;
+  margin: 20px;
   font-size: 2rem;
   font-weight: bold;
   text-align: center;
-
 }
 
 .board {
   display: grid;
   grid-template-columns: repeat(20, 30px);
   grid-template-rows: repeat(20, 30px);
-  gap: 1px;
-  background: #333;
-  padding: 3px;
+  background: #bab2b2; /* nền đen để đường kẻ rõ hơn */
 }
 
 .cell {
   width: 30px;
   height: 30px;
   background: #fff;
+  border: 1px solid #d4d3d3;   /* đường kẻ đều */
+  box-sizing: border-box;   /* tránh lệch kích thước */
   display: flex;
   align-items: center;
   justify-content: center;
@@ -56,7 +55,6 @@ button {
   margin: 30px auto;
 }
 
-/* -----------note-------------- */
 #note {
   margin-top: 10px;
   width: 600px;
